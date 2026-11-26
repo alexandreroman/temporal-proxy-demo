@@ -19,9 +19,9 @@ spec:
       automountServiceAccountToken: false
       containers:
         - name: temporal
-          # Pinned like every other version here. This tag carries CLI 1.10.0,
-          # Server 1.32.2 and Web UI 2.56.1.
-          image: temporalio/temporal:1.10.0
+          # Pinned like every other version here. This tag carries CLI 1.10.1,
+          # Server 1.32.2 and Web UI 2.56.4.
+          image: temporalio/temporal:1.10.1
           # The image already entrypoints on the temporal CLI, so the
           # arguments are all this container needs.
           args:
